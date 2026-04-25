@@ -59,6 +59,7 @@ Generate a 3-email outreach sequence from an Indian exporter to an international
 3. FINAL REMINDER (Day 10): Short, direct, no pressure. Leave door open.
 
 ## Rules:
+- NEVER use the phrase "I hope this email finds you well" or any generic AI fluff opening. Start immediately with the business purpose.
 - Subject lines must be specific and compelling (no generic "Partnership Opportunity" lines)
 - Each email must feel human-written, not template-like
 - Reference real market context if possible
