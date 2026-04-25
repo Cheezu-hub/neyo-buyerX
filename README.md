@@ -1,4 +1,11 @@
-# Neyo Global BuyerX v2 — AI Export Lead Conversion Engine
+# Neyo Global BuyerX v2.0.1 — AI Export Lead Conversion Engine
+
+## 🌟 What's New in v2.0.1
+- **Hardened Security**: Restricted CORS origins to local development and production-ready environments.
+- **Improved Matching Engine**: Added certification blocker logic—AI now detects missing mandatory certifications and flags them as deal-breakers.
+- **Refined Outreach**: AI email generator now avoids generic openings and "AI fluff," delivering more professional and direct business communication.
+- **Updated Dependencies**: Latest security and performance patches for frontend libraries.
+
 
 A production-grade MVP that helps Indian exporters find, prioritize, and convert international buyers using AI.
 
