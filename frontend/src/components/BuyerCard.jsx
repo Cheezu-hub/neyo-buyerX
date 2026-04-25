@@ -63,12 +63,12 @@ export default function BuyerCard({ buyer, rank, exporterProfile, onSaveLead }) 
                 {rank === 1 ? '★' : `#${rank}`}
               </div>
             )}
-            <ProgressRing score={buyer.match_score} size={62} stroke={5} color="#00e094" label="Match" />
+            <ProgressRing score={buyer.match_score} size={62} stroke={5} color="var(--green)" label="Match" />
           </div>
           <ProgressRing
             score={buyer.conversion_score}
             size={62} stroke={5}
-            color="#8b5cf6"
+            color="var(--purple)"
             label="Conversion"
           />
         </div>

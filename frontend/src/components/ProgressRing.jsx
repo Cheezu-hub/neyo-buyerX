@@ -1,4 +1,4 @@
-export default function ProgressRing({ score, size = 56, stroke = 4, color = '#00e094', trackColor = 'rgba(255,255,255,0.08)', label }) {
+export default function ProgressRing({ score, size = 56, stroke = 4, color = '#00e094', trackColor = 'rgba(47, 47, 56, 0.08)', label }) {
   const radius = (size - stroke) / 2
   const circumference = 2 * Math.PI * radius
   const filled = ((score || 0) / 100) * circumference
@@ -36,16 +36,16 @@ export default function ProgressRing({ score, size = 56, stroke = 4, color = '#0
           justifyContent: 'center',
           flexDirection: 'column',
         }}>
-          <span style={{ fontFamily: 'Syne, sans-serif', fontSize: size * 0.25, fontWeight: 700, color: '#e8edf8', lineHeight: 1 }}>
+          <span style={{ fontFamily: 'var(--font-display)', fontSize: size * 0.28, fontWeight: 800, color: 'var(--txt-1)', lineHeight: 1 }}>
             {score ?? '—'}
           </span>
           {size > 48 && (
-            <span style={{ fontSize: size * 0.14, color: 'rgba(255,255,255,0.35)', lineHeight: 1, marginTop: 1 }}>%</span>
+            <span style={{ fontSize: size * 0.14, color: 'var(--txt-3)', lineHeight: 1, marginTop: 1 }}>%</span>
           )}
         </div>
       </div>
       {label && (
-        <span style={{ fontSize: 10.5, fontWeight: 600, color: 'rgba(255,255,255,0.35)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+        <span style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--txt-3)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
           {label}
         </span>
       )}
