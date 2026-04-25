@@ -42,6 +42,7 @@ Score EVERY buyer against the exporter and return the TOP 5 best matches.
 - Region alignment (15 pts): Is buyer in exporter's target regions?
 - Certification match (20 pts): Does exporter have required certifications?
 - Buyer intent signals (15 pts): How active/ready is this buyer?
+CRITICAL: If a mandatory certification is missing, cap the Match Score at maximum 60 and explicitly label it a BLOCKER in the risk_alerts.
 
 ### CONVERSION SCORE (0-100): Measures likelihood to close a deal.
 - Buyer urgency level (25 pts): High/Medium/Low urgency signal
