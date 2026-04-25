@@ -16,16 +16,20 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
 
+
 @app.get("/health")
 def health():
-    return {"status": "ok", "version": "2.0.0", "service": "Neyo BuyerX AI Engine"}
+    return {"status": "ok", "version": "2.0.1", "service": "Neyo BuyerX AI Engine"}
 
 
 @app.post("/match")
